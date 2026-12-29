@@ -1,33 +1,36 @@
-
 # Hi, I'm Muhammad Bello Abdussalam 👋
 
 ### Web3 Developer | AI Agent Builder | Machine Learning Enthusiast
 
-I build at the intersection of Artificial Intelligence, Web3, Machine Learning, Software Engineering, and digital transformation.
+I build practical technology solutions at the intersection of **Artificial Intelligence, Web3, Machine Learning, and Software Engineering**.
 
-I'm passionate about developing practical technology solutions, experimenting with emerging technologies, and making digital innovation more accessible.
+My interests include developing AI-powered applications, building with blockchain technologies, experimenting with intelligent agents, and exploring how emerging technologies can solve real-world problems.
 
-I am also the founder of **Intelligence Systems Academy**, an AI-powered digital skills education and innovation platform focused on empowering individuals through practical technology education and building solutions for Nigeria, Africa, and the world.
+I am the founder of **[Intelligence Systems Academy](https://intelligencesystems-live.onrender.com)** — an AI-powered digital skills education and innovation platform focused on equipping people with practical technology skills and building solutions for Nigeria, Africa, and the world.
 
-## 🚀 What I'm Working On
+My goal is to contribute to technology that is useful, accessible, responsible, and impactful.
 
-- Building AI-powered applications and intelligent agents.
-- Exploring blockchain infrastructure and Web3 applications.
-- Developing machine learning and computer vision solutions.
-- Researching AI safety, evaluation, trust, and responsible AI.
-- Building practical digital learning experiences through Intelligence Systems Academy.
+## 🚀 What I'm Building and Exploring
 
-## 🛠️ Technologies & Interests
+- AI-powered applications, intelligent agents, and agentic workflows.
+- Web3 infrastructure, blockchain applications, and decentralised systems.
+- Machine learning, computer vision, and practical AI solutions.
+- AI safety, evaluation, trust, and responsible AI.
+- Technology education, digital literacy, and innovation through Intelligence Systems Academy.
+
+## 🛠️ Technical Focus
 
 **Artificial Intelligence & Machine Learning**
 - AI Agents and Agentic AI
+- Large Language Model Applications
 - Machine Learning
-- LLM Applications
 - AI Evaluation and Prompt Engineering
-- Computer Vision
+- Computer Vision and OCR
+- AI Integration and API Development
 
 **Web3 & Blockchain**
-- Blockchain Development
+- Blockchain Applications
+- EVM Ecosystems and Wallet Integration
 - Smart Contract Ecosystems
 - Decentralised Applications
 - Web3 Infrastructure
@@ -37,21 +40,25 @@ I am also the founder of **Intelligence Systems Academy**, an AI-powered digital
 - JavaScript / TypeScript
 - React
 - Node.js
+- Flask
 - Git and GitHub
 - API Development
 
+*These are technologies and areas represented across my projects and ongoing development work.*
+
 ## 🌟 Featured Projects
 
-| Project | Description |
+| Project | What it explores |
 |---|---|
-| [AI MarketLink](https://github.com/Belloblaze-web3/ai-marketlink) | AI-powered business validation and marketing intelligence. |
-| [FreshCheck](https://github.com/Belloblaze-web3/freshcheck) | Evidence-based verification of potentially outdated AI answers. |
-| [ProofDrop](https://github.com/Belloblaze-web3/proofdrop) | AI-assisted, contribution-based community distribution. |
-| [OCR Vision Studio](https://github.com/Belloblaze-web3/ocr-vision-studio) | OCR and open-vocabulary object detection platform. |
-| [Meta Anatomy Research Lab](https://github.com/Belloblaze-web3/meta-anatomy-research-lab) | Interactive anatomy and AI engineering education. |
-| [SignalMint](https://github.com/Belloblaze-web3/SignalMint) | AI and Web3 project workspace. |
+| [AI MarketLink](https://github.com/Belloblaze-web3/ai-marketlink) | An AI-powered business validation and marketing intelligence prototype for entrepreneurs. |
+| [ProofDrop](https://github.com/Belloblaze-web3/proofdrop) | A contribution-based distribution platform where AI assists evaluation and humans make final decisions. |
+| [FreshCheck](https://github.com/Belloblaze-web3/freshcheck) | An evidence-based system for identifying potentially outdated claims in AI-generated answers. |
+| [OCR Vision Studio](https://github.com/Belloblaze-web3/ocr-vision-studio) | An AI vision platform combining optical character recognition and open-vocabulary object detection. |
+| [Meta Anatomy Research Lab](https://github.com/Belloblaze-web3/meta-anatomy-research-lab) | An interactive educational atlas integrating anatomy, engineering models, and an AI assistant. |
 
-## 🏆 Professional Development
+Explore more of my work in my [GitHub repositories](https://github.com/Belloblaze-web3?tab=repositories).
+
+## 🏆 Professional Development & Fellowships
 
 - AMD ROCm Certified Associate
 - AMD AI Academy
@@ -62,18 +69,24 @@ I am also the founder of **Intelligence Systems Academy**, an AI-powered digital
 
 ## 🌍 Beyond Code
 
-I am interested in:
-- Responsible AI and AI governance.
-- Technology education and digital literacy.
-- Online safety and digital trust.
+I am also passionate about:
+
+- Responsible AI, AI safety, and technology governance.
+- Digital skills education and AI literacy.
+- Online safety, digital trust, and cybersecurity awareness.
 - Building technology ecosystems across Africa.
-- Mentoring and empowering emerging developers.
+- Mentoring and supporting emerging developers and innovators.
+
+Through Intelligence Systems Academy, I am working towards making practical digital education and innovation more accessible.
 
 ## 🤝 Let's Connect
 
-- LinkedIn: [Muhammad Bello Abdussalam](https://www.linkedin.com/in/muhammad-bello-abdussalam-bb7b4b2b6)
-- GitHub: [@Belloblaze-web3](https://github.com/Belloblaze-web3)
+- **LinkedIn:** [Muhammad Bello Abdussalam](https://www.linkedin.com/in/muhammad-bello-abdussalam-bb7b4b2b6)
+- **GitHub:** [@Belloblaze-web3](https://github.com/Belloblaze-web3)
+- **Intelligence Systems Academy:** [Visit the platform](https://intelligencesystems-live.onrender.com)
+
+---
 
 **Building practical technology. Empowering people. Creating impact.**
 
-Nigeria, Africa and the world. 🌍
+*Nigeria, Africa and the world. 🌍*
